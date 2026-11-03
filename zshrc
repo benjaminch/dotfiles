@@ -77,6 +77,9 @@ plugins=(
 
 source $ZSH/oh-my-zsh.sh
 
+# Use native Zsh completion on Tab; keep the other fzf key bindings.
+bindkey '^I' expand-or-complete
+
 # Initialize zoxide
 # --cmd z: Use 'z' command instead of default 'cd'
 # This gives you: z <path>, zi (interactive), za (add), zq (query), zr (remove)
