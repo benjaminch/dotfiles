@@ -14,6 +14,7 @@ Personal dotfiles managed with [dotter](https://github.com/SuperCuber/dotter).
 ### Development Tools
 - **Editor**: [Neovim](https://neovim.io/) with [LazyVim](https://www.lazyvim.org/)
 - **Git UI**: [Lazygit](https://github.com/jesseduffield/lazygit)
+- **Git diffs**: [Difftastic](https://difftastic.wilfred.me.uk/) - syntax-aware diffs by default
 - **Kubernetes**: [k9s](https://k9scli.io/)
 
 ### Modern CLI Replacements

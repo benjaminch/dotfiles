@@ -63,6 +63,8 @@
 	trustexitcode = false
 
 [diff]
+	# Use Difftastic for git diff
+	external = difft
 	# Better algorithm for diffs
 	algorithm = histogram
 	# Make old/new file roles easier to read in split diff tools

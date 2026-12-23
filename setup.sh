@@ -27,6 +27,7 @@ brew install --cask nikitabobko/tap/aerospace
 brew install koekeishiya/formulae/skhd
 
 # TOOLS
+brew install difftastic # syntax-aware git diffs
 brew install bat     # better cat
 brew install fzf     # files search
 brew install ripgrep # better grep
