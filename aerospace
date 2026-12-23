@@ -7,8 +7,11 @@
 enable-normalization-flatten-containers = false
 enable-normalization-opposite-orientation-for-nested-containers = false
 
+# Use tiled windows for new workspaces
+default-root-container-layout = 'tiles'
+
 [mode.main.binding]
-alt-enter = '''exec-and-forget osascript -e '
+ctrl-alt-enter = '''exec-and-forget osascript -e '
 tell application "Terminal"
     do script
     activate
@@ -16,32 +19,32 @@ end tell'
 '''
 
 # i3 wraps focus by default
-alt-j = 'focus --boundaries-action wrap-around-the-workspace left'
-alt-k = 'focus --boundaries-action wrap-around-the-workspace down'
-alt-l = 'focus --boundaries-action wrap-around-the-workspace up'
-alt-semicolon = 'focus --boundaries-action wrap-around-the-workspace right'
+ctrl-alt-j = 'focus --boundaries-action wrap-around-the-workspace left'
+ctrl-alt-k = 'focus --boundaries-action wrap-around-the-workspace down'
+ctrl-alt-l = 'focus --boundaries-action wrap-around-the-workspace up'
+ctrl-alt-semicolon = 'focus --boundaries-action wrap-around-the-workspace right'
 
-alt-shift-j = 'move left'
-alt-shift-k = 'move down'
-alt-shift-l = 'move up'
-alt-shift-semicolon = 'move right'
+ctrl-alt-shift-j = 'move left'
+ctrl-alt-shift-k = 'move down'
+ctrl-alt-shift-l = 'move up'
+ctrl-alt-shift-semicolon = 'move right'
 
 # Consider using 'join-with' command as a 'split' replacement if you want to enable normalizations
-alt-h = 'split horizontal'
-alt-v = 'split vertical'
+ctrl-alt-h = 'split horizontal'
+ctrl-alt-v = 'split vertical'
 
-alt-f = 'fullscreen'
+ctrl-alt-f = 'fullscreen'
 
-alt-s = 'layout v_accordion'               # 'layout stacking' in i3
-alt-w = 'layout h_accordion'               # 'layout tabbed' in i3
-alt-e = 'layout tiles horizontal vertical' # 'layout toggle split' in i3
+ctrl-alt-s = 'layout v_accordion'               # 'layout stacking' in i3
+ctrl-alt-w = 'layout h_accordion'               # 'layout tabbed' in i3
+ctrl-alt-e = 'layout tiles horizontal vertical' # 'layout toggle split' in i3
 
-alt-shift-space = 'layout floating tiling' # 'floating toggle' in i3
+ctrl-alt-shift-space = 'layout floating tiling' # 'floating toggle' in i3
 
 # See: https://nikitabobko.github.io/AeroSpace/commands#workspace-back-and-forth
-alt-tab = 'workspace-back-and-forth'
+ctrl-alt-tab = 'workspace-back-and-forth'
 # See: https://nikitabobko.github.io/AeroSpace/commands#move-workspace-to-monitor
-alt-shift-tab = 'move-workspace-to-monitor --wrap-around next'
+ctrl-alt-shift-tab = 'move-workspace-to-monitor --wrap-around next'
 
 # Not supported, because this command is redundant in AeroSpace mental model.
 # See: https://nikitabobko.github.io/AeroSpace/guide#floating-windows
@@ -51,31 +54,31 @@ alt-shift-tab = 'move-workspace-to-monitor --wrap-around next'
 # should be supported at all https://github.com/nikitabobko/AeroSpace/issues/5
 # alt-a = 'focus parent'
 
-alt-1 = 'workspace 1'
-alt-2 = 'workspace 2'
-alt-3 = 'workspace 3'
-alt-4 = 'workspace 4'
-alt-5 = 'workspace 5'
-alt-6 = 'workspace 6'
-alt-7 = 'workspace 7'
-alt-8 = 'workspace 8'
-alt-9 = 'workspace 9'
-alt-0 = 'workspace 10'
+ctrl-alt-1 = 'workspace 1'
+ctrl-alt-2 = 'workspace 2'
+ctrl-alt-3 = 'workspace 3'
+ctrl-alt-4 = 'workspace 4'
+ctrl-alt-5 = 'workspace 5'
+ctrl-alt-6 = 'workspace 6'
+ctrl-alt-7 = 'workspace 7'
+ctrl-alt-8 = 'workspace 8'
+ctrl-alt-9 = 'workspace 9'
+ctrl-alt-0 = 'workspace 10'
 
-alt-shift-1 = 'move-node-to-workspace 1'
-alt-shift-2 = 'move-node-to-workspace 2'
-alt-shift-3 = 'move-node-to-workspace 3'
-alt-shift-4 = 'move-node-to-workspace 4'
-alt-shift-5 = 'move-node-to-workspace 5'
-alt-shift-6 = 'move-node-to-workspace 6'
-alt-shift-7 = 'move-node-to-workspace 7'
-alt-shift-8 = 'move-node-to-workspace 8'
-alt-shift-9 = 'move-node-to-workspace 9'
-alt-shift-0 = 'move-node-to-workspace 10'
+ctrl-alt-shift-1 = 'move-node-to-workspace 1'
+ctrl-alt-shift-2 = 'move-node-to-workspace 2'
+ctrl-alt-shift-3 = 'move-node-to-workspace 3'
+ctrl-alt-shift-4 = 'move-node-to-workspace 4'
+ctrl-alt-shift-5 = 'move-node-to-workspace 5'
+ctrl-alt-shift-6 = 'move-node-to-workspace 6'
+ctrl-alt-shift-7 = 'move-node-to-workspace 7'
+ctrl-alt-shift-8 = 'move-node-to-workspace 8'
+ctrl-alt-shift-9 = 'move-node-to-workspace 9'
+ctrl-alt-shift-0 = 'move-node-to-workspace 10'
 
-alt-shift-c = 'reload-config'
+ctrl-alt-shift-c = 'reload-config'
 
-alt-r = 'mode resize'
+ctrl-alt-r = 'mode resize'
 
 [mode.resize.binding]
 l = 'resize width +50'
@@ -115,7 +118,8 @@ run = ['move-node-to-workspace 3']
 if.app-id = 'com.jetbrains.intellij'
 run = ['move-node-to-workspace 4']
 [[on-window-detected]]
+if.app-id = 'com.t3tools.t3code'
+run = ['move-node-to-workspace 4']
+[[on-window-detected]]
 if.app-id = 'com.microsoft.VSCode'
-run = ['move-node-to-workspace 5']
-if.app-id = 'com.openai.codex'
 run = ['move-node-to-workspace 5']
