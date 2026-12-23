@@ -2,6 +2,8 @@
 
 Personal dotfiles managed with [dotter](https://github.com/SuperCuber/dotter).
 
+Raccourcis et commandes à réviser : [aide-mémoire quotidien](SHORTCUTS.md).
+
 ## 📦 What's Included
 
 ### Terminal & Shell
