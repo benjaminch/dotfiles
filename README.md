@@ -112,6 +112,14 @@ your-config = "~/.config/your-app"
 
 For files containing secrets (like `zshrc_qovery_aliases`), keep them in `~/` but don't add them to the dotfiles repo. The zshrc is configured to source them conditionally.
 
+### T3 Code MCP servers
+
+Dotter deploys `t3-code/mcp-servers.json` as a portable reference at
+`~/.config/t3-code/mcp-servers.json`. T3 Code does not load this file
+automatically. On each machine, ask a T3 Code agent to configure the servers
+listed there, then sign in through T3 Code. Machine-specific settings and OAuth
+credentials stay outside this repository.
+
 ## 📁 Structure
 
 ```

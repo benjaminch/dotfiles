@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "eskimoz": {
+      "url": "https://api.eskimoz.app/mcp"
+    }
+  }
+}
