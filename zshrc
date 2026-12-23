@@ -1,3 +1,9 @@
+# >>> lig pre >>>
+if command -v lig >/dev/null 2>&1; then
+  eval "$(lig init zsh pre)"
+fi
+# <<< lig pre <<<
+
 # If you come from bash you might have to change your $PATH.
 # export PATH=$HOME/bin:/usr/local/bin:$PATH
 
@@ -179,3 +185,9 @@ fi
 if [ -f "$HOME/.config/broot/launcher/bash/br" ]; then
   source "$HOME/.config/broot/launcher/bash/br"
 fi
+
+# >>> lig post >>>
+if command -v lig >/dev/null 2>&1; then
+  eval "$(lig init zsh post)"
+fi
+# <<< lig post <<<

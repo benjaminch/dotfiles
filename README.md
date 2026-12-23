@@ -12,6 +12,7 @@ Raccourcis et commandes à réviser : [aide-mémoire quotidien](SHORTCUTS.md).
 - **Terminal Multiplexer**: [Zellij](https://zellij.dev/)
 - **Prompt**: [Starship](https://starship.rs/)
 - **History**: [Atuin](https://atuin.sh/) - magical shell history
+- **Autocomplete**: [Lig](https://github.com/KevenGoncalves/lig) - suggestions as you type
 
 ### Development Tools
 - **Editor**: [Neovim](https://neovim.io/) with [LazyVim](https://www.lazyvim.org/)
@@ -63,6 +64,7 @@ This will install:
 - Dotter (dotfile manager)
 - Zellij
 - Atuin
+- Lig
 - AeroSpace & skhd
 - All modern CLI tools (including sobriquet)
 - Development tools (Neovim, Rust, Go, etc.)
@@ -120,6 +122,7 @@ dotfiles/
 ├── zellij/           # Zellij config
 ├── k9s/              # Kubernetes k9s config
 ├── lazygit/          # Lazygit config
+├── lig/              # Terminal autocomplete config
 ├── aerospace         # AeroSpace tiling manager config
 ├── gitconfig         # Git configuration
 ├── gitignore_global  # Global gitignore
@@ -131,6 +134,20 @@ dotfiles/
 ```
 
 ## ⚡ Key Features
+
+### Lig (Terminal Autocomplete)
+
+Open a new terminal after deploying the dotfiles. Type `git checkout ` to see
+branch suggestions, use `Tab` to move through suggestions, `Enter` to accept,
+and `Esc` to dismiss. `Ctrl+Space` toggles the popup.
+
+Lig's history is disabled in `lig/config.toml` so `Ctrl+R` keeps opening Atuin.
+Its startup hook goes first in `zshrc` because it restarts the shell inside
+Lig; its completion hook goes last so it loads after plugins and the prompt.
+Both hooks check that Lig is installed before running.
+
+Run `lig doctor` in the new terminal to check the integration. To start a shell
+without Lig for one session, run `LIG_DISABLE=1 zsh`.
 
 ### Zoxide (Smart Directory Jumping)
 ```bash

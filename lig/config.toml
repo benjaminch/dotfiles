@@ -1,0 +1,3 @@
+[behavior]
+# Keep Atuin's Ctrl+R binding and history storage.
+history = false

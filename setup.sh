@@ -18,6 +18,9 @@ brew install zellij
 # Install better command history (atuin)
 brew install atuin
 
+# Install terminal autocomplete (lig)
+brew install kevengoncalves/tap/lig
+
 # TILING MANAGER
 
 # Install Aerospace (tiling manager)
