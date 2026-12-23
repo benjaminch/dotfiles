@@ -23,7 +23,8 @@ auto_sync = true
 # update_check = true
 
 ## address of the sync server
-sync_address = "https://atuin.tests.sh"
+sync_address = "https://atuin.tests.sh/"
+search_mode = "daemon-fuzzy"
 
 ## enable sync v2 (faster and more efficient)
 [sync]
@@ -94,3 +95,10 @@ records = true
 # cwd_filter = [
 #   "^/very/secret/area"
 # ]
+
+[daemon]
+enabled = true
+autostart = true
+
+[threads]
+enabled = true
